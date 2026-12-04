@@ -1,23 +1,19 @@
-const math=require("./math.js"); //local module
-const os=require("os"); //core mpodule
-const express=require("express"); //third party module
 
- import { add, subtract } from "./math.js"; //local module
+// 1. Local module
+const math = require("./math.js");
 
+// 2. Core module
+const os = require("os");
 
- console.log(add(5, 10));
- console.log(subtract(10, 5));
- console.log(os.cpus().length);
+// 3. Third-party module
+const express = require("express");
 
+// Using local module
+console.log(math.add(5, 10));
+console.log(math.subtract(10, 5));
 
+// Using core module
+console.log(os.cpus().length);
 
-
- console.log(math.add(5, 10));
- console.log(math.subtract(10, 5));
-
- console.log("Hello Students!!")
-
- const math=require("./math.js");
-
- console.log(math.add(5, 10));
- console.log(math.subtract(10, 5));
+// Hello message
+console.log("Hello Students!!");
