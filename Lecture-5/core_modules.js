@@ -1,3 +1,10 @@
+const crypto=require('crypto');
+const path=require('path');
+const fs=require('fs');
+const os=require('os');
+const dns=require('dns');
+const process=require('process');
+
 // const os=require('os');
 // console.log(os.platform());
 // console.log(os.arch());
