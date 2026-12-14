@@ -2,7 +2,7 @@ use("GoogleDB")
 
 db.employee.insert([
     {
-        empID: 101,
+        empID: 103,
         Name: "Suresh",
         salary: 65000,
         department: "Finance",
@@ -10,7 +10,7 @@ db.employee.insert([
         age: 25
     },
     {
-        empID: 102,
+        empID: 104,
         Name: "Mukesh",
         salary: 65000,
         department: "Finance",
@@ -18,15 +18,15 @@ db.employee.insert([
         age: 25
     },
     {
-        empID: 103,
-        Name: "Kusum",
+        empID: 105,
+        Name: "Kiran",
         salary: 65000,
         department: "Finance",
         contact: 6877557564,
         age: 27
     },
     {
-        empID: 104,
+        empID: 106,
         Name: "Mahendra",
         salary: 65000,
         department: "Finance",

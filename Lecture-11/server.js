@@ -5,10 +5,7 @@ const PORT=3000
 app.use(express.json());  //json data parse   //midleware
 
 app.get("/:id",(req,res)=>{
-    const id=req.params.id;
-    // console.log(req.url)
-    // console.log(req.method)
-    // console.log(req.headers)
+    const id=req.params.id;  
     res.send("Hello World");
 });
 
