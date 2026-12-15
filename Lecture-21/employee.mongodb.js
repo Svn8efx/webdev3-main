@@ -1,88 +1,113 @@
 use("GoogleDB")
 
+
+///Create operation  1. insert   2. insertOne  3. insertMany
 // db.employee.insert(
 //     {
-//         empID: 101,
+//         empId: 102,
 //         Name: "Suresh",
-//         salary: 65000,
-//         department: "Finance",
-//         contact: 6877557864,
-//         age: 26
+//         salary: 650000,
+//         department: "HR",
+//         contact: 9274434532,
+//         age: 25
 //     }
 // )
 
 // db.employee.insertOne(
 //     {
-//         empID: 102,
-//         Name: "Mahi",
-//         salary: 65000,
-//         department: "Finance",
-//         contact: 6877557864,
-//         age: 29
-
+//         empId: 103,
+//         Name: "Ritu",
+//         salary: 790000,
+//         department: "IT",
+//         contact: 9274634533,
+//         age: 20
 //     }
 // )
 
 // db.employee.insertMany(
 //     [
 //         {
-//             empID: 103,
-//             Name: "Ritu",
-//             salary: 65000,
-//             department: "Finance",
-//             contact: 6877557164,
-//             age: 27
+//             empId: 104,
+//             Name: "Reena",
+//             salary: 750000,
+//             department: "IT",
+//             contact: 92741224533,
+//             age: 28
 //         },
 //         {
-//             empID: 105,
-//         Name: "Mukesh",
-//         salary: 65000,
-//         department: "Finance",
-//         contact: 687757864,
-//         age: 22
+//             empId: 105,
+//             Name: "Rohit",
+//             salary: 850000,
+//             department: "Finance",
+//             contact: 92744334534,
+//             age: 30
 //         }
-
 //     ]
 // )
 
+
+/////read operation  1. find()  2. findOne()
+
 // db.employee.find()
 // db.employee.findOne()
+
 // db.employee.find({department: "IT"})
 // db.employee.findOne({department: "IT"})
 
-// db.employee,updateOne(
-//     {id: "objectid karke string hogi"}, //kisko update karna hai
-//     {// kahan update karna hai
+
+///Update operation  1. updateOne()  2. updateMany()
+
+// db.employee.updateOne(
+//     {_id: ObjectId('6ad9baf78d1f980f306eab39')},
+//     {
 //         $set:{
-//             age: 28,
-//             salary: 900000
+//             age:25,
+//             salary: 800000
 //         }
 //     }
 // )
-// db.employee.updateMany[
+
+// db.employee.updateMany(
 //     {department: "Finance"},
 //     {
 //         $set:{
-//             salary:950000
+//             salary: 950000
 //         }
 //     }
-// ]
+// )
 
-// delete operation 1. deleteOne()
 
-// db.employee.deleteOne({_id:ObjectId('75864nbk4i32yh')})
+////delete operation  1. deleteOne()  2. deleteMany()
 
-// db.employee.deleteMany()
+// db.employee.deleteOne({_id: ObjectId('6ad9bf74d4287b7563aa953c')})
+
 
 // db.employee.find(
 //     {
-//         department:($eq:"IT")
+//         age:{
+//             $gte:25
+//         }
 //     }
 // )
 
 // db.employee.find(
-//     {deaprtment: "Finance", age:{$gte:25}}
+//     {
+//         department:{
+//             $eq:"IT"
+//         }
+//     }
 // )
+
+
+///AND
+
+// db.employee.find(
+//     {department:"Finance",age:{$gt:25}}
+// )
+
+
+
+///OR
 
 // db.employee.find(
 //     {
@@ -92,19 +117,8 @@ use("GoogleDB")
 //         ]
 //     }
 // )
-//db.employee.find({},{Name:1, salary:1,department:1,_id:0}) //Projection
 
-//db.employee.find({department: "Finance"},{Name:1, salary:1,department:1,_id:0}) //only Finance data will come
+// db.employee.find({department:"Finance"},{Name:1,department:1,salary:1,_id:0})
 
-//db.employee.find().limit(2) //first two data
-
-//db.employee.find().skip(2) //skip first two data
-//db.employee.find().skip(0).limit(2)
-
-//db.employee.find().sort({salary:1}) //ascending order
-//db.employee.find().sort({empId:-1}) //descending order
-
-
-
-
-
+// db.employee.find().skip(2).limit(2)
+// db.employee.find().sort({empId:-1})
