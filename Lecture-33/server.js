@@ -1,17 +1,17 @@
 const bcrypt=require("bcrypt");
 
-const password="jack@1234"
-const copypassword="jack@1234"
+const password="Jack@1234"
+const passwordcopy="Jack@1234"
 
-const excryptpassPassword=async(password)=>{
+const excryptPassword=async(password)=>{
     const salt=await bcrypt.genSalt(10);
-    console.log("salt:",salt);
-    const hashedpassword=await bcrypt.hash(password,salt);
-    console.log("hashed password:",hashedpassword);
+    console.log("Salt:",salt);
+    const hashedPassword=await bcrypt.hash(password,salt);
+    console.log("Hashed Password:",hashedPassword);
 
-    const isMatch=await bcrypt.compare("jack@1234",hashedpassword)
-    console.log("password Match:",isMatch);
+    const isMatch=await bcrypt.compare("Jack@1234",hashedPassword);
+    console.log("Password Match:",isMatch);
 }
 
-excryptpassPassword(password);
-//excryptpassPassword(copypassword);
+excryptPassword(password);
+// excryptPassword(passwordcopy);
